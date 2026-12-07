@@ -1,0 +1,13 @@
+file,order,shape,var,seed,loglik_MAP90,loglik_cal,diff_cal_minus_MAP
+chain_T12000_normal_V3_s2440.mat,1,normal,3,2440,-26356.2240,-26356.2240,0.0000
+chain_T12000_normal_V4_s4867.mat,2,normal,4,4867,-26223.9712,-26223.9712,0.0000
+chain_T12000_lognormal_V3_s4990.mat,3,lognormal,3,4990,-26923.9528,-26923.9528,0.0000
+chain_T12000_lognormal_V4_s1967.mat,4,lognormal,4,1967,-26316.7893,-26316.7893,0.0000
+chain_T12000_gnormal_V3_s9708.mat,5,gnormal,3,9708,-26276.9380,-26276.9380,0.0000
+chain_T12000_gnormal_V4_s7123.mat,6,gnormal,4,7123,-26216.5412,-26216.5412,0.0000
+chain_T12000_tnormal_V3_s9548.mat,7,tnormal,3,9548,-26356.1636,-26356.1636,0.0000
+chain_T12000_tnormal_V4_s7998.mat,8,tnormal,4,7998,-26221.0482,-26221.0482,0.0000
+chain_T12000_gamma_V3_s3614.mat,9,gamma,3,3614,-26576.5677,-26576.5677,0.0000
+chain_T12000_gamma_V4_s5838.mat,10,gamma,4,5838,-26264.7546,-26264.7546,0.0000
+chain_T12000_gev_V3_s6417.mat,11,gev,3,6417,-26778.5248,-26778.5248,0.0000
+chain_T12000_gev_V4_s3040.mat,12,gev,4,3040,-26342.5694,-26342.5694,0.0000

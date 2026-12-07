@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and the MODELAVG toolbox (see NOTICE.md)."
+title: "Dynamic Bayesian model averaging for hydrological ensemble forecasting"
+type: article
+authors:
+  - family-names: "[TODO: surname]"
+    given-names: "[TODO: given names]"
+    orcid: "https://orcid.org/[TODO: 0000-0000-0000-0000]"
+doi: "[TODO: manuscript DOI]"
+year: 2026
+journal: "Water Resources Research"
+license: GPL-3.0
+repository-code: "https://github.com/[TODO: username]/DBMA-WJB-Leaf"
+url: "[TODO: Zenodo DOI URL]"
+keywords:
+  - Bayesian model averaging
+  - hydrological forecasting
+  - ensemble postprocessing
+  - uncertainty quantification
+abstract: "Code and data for the dynamic Bayesian model averaging (DBMA) method applied to the Wangjiaba basin and Leaf River case studies."
