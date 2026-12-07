@@ -1,6 +1,6 @@
 # DBMA for hydrological ensemble forecasting
 
-MATLAB code for the dynamic Bayesian model averaging (DBMA) method described in our manuscript submitted to *Water Resources Research*. The repository contains the implementation, the BMA baseline built on the MODELAVG toolbox, and the scripts that reproduce the tables and figures for two case studies: the Wangjiaba basin (WJB) and Leaf River.
+MATLAB code for the dynamic Bayesian model averaging (DBMA) method described in our manuscript. The repository contains the implementation, the BMA baseline built on the MODELAVG toolbox, and the scripts that reproduce the tables and figures for two case studies: the Wangjiaba basin (WJB) and Leaf River.
 
 > **Data availability.** All sampled parameter chains and calibration `.mat` files (82 files) are archived on Zenodo: **https://doi.org/10.5281/zenodo.24913493**. Everything else — code, plain-text inputs, saved BMA/DBMA results, tables, and figures — is included in this repository. Download the Zenodo archive and place its contents back into the original folder layout before running the scripts (see "Reproduction" below).
 
@@ -66,8 +66,3 @@ Download the Zenodo chain archive first and extract it into this folder so that 
 4. Supporting information: `DBMA/Leaf/generate_leaf_SI_figures_S6_S7.m`, `DBMA/Leaf/generate_leaf_TableS6_S7.m`.
 5. Marginal-distribution settings: `DBMA/Leaf/FindMarDis_Leaf.m`.
 
-**Important:** the DBMA results for the calibration period are in-sample and are not part of the method comparison; only the operational and testing periods are compared. The DBMA regularization parameter `lambda` is tuned on the operational period only, then held fixed for all periods.
-
-## Citation
-
-Please cite the manuscript once published; see `CITATION.cff` for the citation metadata. Please also cite the MODELAVG toolbox (Vrugt, 2023, *Water Resources Research*) as described in `NOTICE.md`.
