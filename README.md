@@ -2,7 +2,7 @@
 
 MATLAB code for the dynamic Bayesian model averaging (DBMA) method described in our manuscript submitted to *Water Resources Research*. The repository contains the implementation, the BMA baseline built on the MODELAVG toolbox, and the scripts that reproduce the tables and figures for two case studies: the Wangjiaba basin (WJB) and Leaf River.
 
-> **Data availability.** All sampled parameter chains and calibration `.mat` files (82 files) are archived on Zenodo: **[TODO: insert Zenodo DOI here]**. Everything else — code, plain-text inputs, saved BMA/DBMA results, tables, and figures — is included in this repository. Download the Zenodo archive and place its contents back into the original folder layout before running the scripts (see "Reproduction" below).
+> **Data availability.** All sampled parameter chains and calibration `.mat` files (82 files) are archived on Zenodo: **https://doi.org/10.5281/zenodo.24913493**. Everything else — code, plain-text inputs, saved BMA/DBMA results, tables, and figures — is included in this repository. Download the Zenodo archive and place its contents back into the original folder layout before running the scripts (see "Reproduction" below).
 
 ## License
 
